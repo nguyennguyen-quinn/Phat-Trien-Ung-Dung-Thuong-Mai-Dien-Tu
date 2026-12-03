@@ -3,13 +3,125 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>CSS cơ bản</title>
+  <meta name="description" content="Portfolio học tập CSS Cơ bản - Lab 04 của sinh viên môn Phát triển ứng dụng Thương mại điện tử.">
+  <title>CSS Cơ bản – Lab 04 | Portfolio học tập</title>
+  <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-  <main>
-    <h1>CSS cơ bản</h1>
-    <p>Khu vực dành cho nội dung và bài thực hành CSS cơ bản.</p>
-    <p><a href="../index.html">Quay lại portfolio</a></p>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="CSS Cơ bản, về đầu trang"><span class="brand-mark">&lt;/&gt;</span> CSS Cơ bản <span class="brand-divider">/</span> Lab 04</a>
+    <nav aria-label="Điều hướng chính">
+      <a href="#gioi-thieu">Giới thiệu</a>
+      <a href="#bai-tap">Bài tập</a>
+      <a href="#kien-thuc">Kiến thức</a>
+      <a href="#tu-danh-gia">Tự đánh giá</a>
+    </nav>
+  </header>
+
+  <main id="home">
+    <section class="hero section-wrap" aria-labelledby="profile-title">
+      <div class="hero-copy">
+        <p class="eyebrow">PORTFOLIO HỌC TẬP <span>•</span> HỌC PHẦN CSS CƠ BẢN</p>
+        <h1 id="profile-title">Xin chào, mình đang học <span>CSS Cơ bản.</span></h1>
+        <p class="hero-description">Đây là không gian tổng hợp quá trình thực hành Lab 04 — từ những quy tắc CSS đầu tiên đến cách hoàn thiện giao diện web.</p>
+        <a class="button button-primary" href="#bai-tap">Khám phá bài thực hành <span aria-hidden="true">↓</span></a>
+      </div>
+      <aside class="profile-card" aria-label="Thông tin sinh viên">
+        <div class="avatar-frame">
+          <img src="images/avatar.jpg" alt="Ảnh đại diện sinh viên">
+        </div>
+        <p class="profile-label">SINH VIÊN</p>
+        <h2>NGUYỄN THỊ KIM NGUYÊN</h2>
+        <dl class="student-details">
+          <div><dt>MSSV</dt><dd>89252020056</dd></div>
+          <div><dt>Lớp học phần</dt><dd>Phát triển ứng dụng TMĐT - 26C3INF50902701 - T3</dd></div>
+        </dl>
+        <a class="button button-outline" href="https://github.com/nguyennguyen-quinn" target="_blank" rel="noopener noreferrer">GitHub cá nhân <span aria-hidden="true">↗</span></a>
+      </aside>
+    </section>
+
+    <section class="intro section-wrap section-block" id="gioi-thieu">
+      <div class="section-heading">
+        <p class="eyebrow">01 / TỔNG QUAN</p>
+        <h2>Giới thiệu bài thực hành</h2>
+      </div>
+      <div class="intro-panel">
+        <p>Lab 04 giúp mình làm quen với cách dùng CSS để định dạng và tổ chức giao diện trang web. Qua từng bài, mình thực hành cách thêm kiểu trực tiếp, nhúng CSS trong trang và quản lý CSS bằng tệp riêng; đồng thời tìm hiểu bộ chọn, cascade, box model, màu nền và chữ. CSS không chỉ giúp trang web đẹp hơn mà còn tạo bố cục rõ ràng, dễ đọc và nhất quán. Khi giao diện được trình bày hợp lý trên nhiều kích thước màn hình, người dùng cũng thao tác thuận tiện hơn — đó là một phần quan trọng của trải nghiệm người dùng (UX).</p>
+      </div>
+    </section>
+
+    <section class="exercises section-wrap section-block" id="bai-tap">
+      <div class="section-heading">
+        <p class="eyebrow">02 / THỰC HÀNH</p>
+        <h2>Hành trình qua 13 Exercise</h2>
+        <p class="section-lead">Chọn một bài để xem nội dung thực hành. Mỗi trang có liên kết chuyển giữa các bài.</p>
+      </div>
+      <div class="exercise-groups">
+        <article class="group-card">
+          <div class="group-heading"><span class="group-number">01</span><div><h3>Bắt đầu với CSS</h3><p>Ba cách áp dụng kiểu cho trang web</p></div></div>
+          <div class="exercise-links">
+            <a href="Lab04/lab04-exercise01.html"><span>4.1</span> Adding Styles <b aria-hidden="true">↗</b></a>
+            <a href="Lab04/lab04-exercise02.html"><span>4.2</span> Embedded Style Sheets <b aria-hidden="true">↗</b></a>
+            <a href="Lab04/lab04-exercise03.html"><span>4.3</span> External Style Sheets <b aria-hidden="true">↗</b></a>
+          </div>
+        </article>
+        <article class="group-card">
+          <div class="group-heading"><span class="group-number">02</span><div><h3>CSS Selectors</h3><p>Chọn đúng phần tử để tạo kiểu</p></div></div>
+          <div class="exercise-links">
+            <a href="Lab04/lab04-exercise04.html"><span>4.4</span> Element, Class &amp; ID <b aria-hidden="true">↗</b></a>
+            <a href="Lab04/lab04-exercise05.html"><span>4.5</span> Attribute Selectors <b aria-hidden="true">↗</b></a>
+            <a href="Lab04/lab04-exercise06.html"><span>4.6</span> Pseudo-classes <b aria-hidden="true">↗</b></a>
+            <a href="Lab04/lab04-exercise07.html"><span>4.7</span> Contextual Selectors <b aria-hidden="true">↗</b></a>
+          </div>
+        </article>
+        <article class="group-card">
+          <div class="group-heading"><span class="group-number">03</span><div><h3>Bố cục &amp; trình bày</h3><p>Quy tắc ưu tiên và không gian hiển thị</p></div></div>
+          <div class="exercise-links">
+            <a href="Lab04/lab04-exercise08.html"><span>4.8</span> CSS Cascade <b aria-hidden="true">↗</b></a>
+            <a href="Lab04/lab04-exercise09.html"><span>4.9</span> Box Model <b aria-hidden="true">↗</b></a>
+            <a href="Lab04/lab04-exercise10.html"><span>4.10</span> Background Style <b aria-hidden="true">↗</b></a>
+          </div>
+        </article>
+        <article class="group-card">
+          <div class="group-heading"><span class="group-number">04</span><div><h3>Typography</h3><p>Kích thước chữ, phông chữ và đoạn văn</p></div></div>
+          <div class="exercise-links">
+            <a href="Lab04/lab04-exercise11.html"><span>4.11</span> CSS Font Sizes <b aria-hidden="true">↗</b></a>
+            <a href="Lab04/lab04-exercise12.html"><span>4.12</span> CSS Fonts <b aria-hidden="true">↗</b></a>
+            <a href="Lab04/lab04-exercise13.html"><span>4.13</span> CSS Paragraphs <b aria-hidden="true">↗</b></a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="knowledge section-wrap section-block" id="kien-thuc">
+      <div class="section-heading">
+        <p class="eyebrow">03 / GHI CHÚ HỌC TẬP</p>
+        <h2>Kiến thức &amp; kỹ năng đã học</h2>
+      </div>
+      <div class="knowledge-grid">
+        <article><span>01</span><h3>Cách viết CSS</h3><p>Mình phân biệt được kiểu nội tuyến, CSS nhúng và CSS ngoài; mỗi cách phù hợp với một mục đích và quy mô khác nhau.</p></article>
+        <article><span>02</span><h3>Bộ chọn</h3><p>Mình biết dùng bộ chọn phần tử, class, ID, thuộc tính, pseudo-class và bộ chọn theo ngữ cảnh để nhắm đến nội dung cần định dạng.</p></article>
+        <article><span>03</span><h3>Cascade &amp; độ ưu tiên</h3><p>Mình hiểu rằng thứ tự khai báo, độ đặc hiệu và quy tắc kế thừa ảnh hưởng đến kiểu cuối cùng mà trình duyệt hiển thị.</p></article>
+        <article><span>04</span><h3>Box model</h3><p>Mình có thể nhận diện content, padding, border và margin để kiểm soát kích thước cũng như khoảng cách giữa các thành phần.</p></article>
+        <article><span>05</span><h3>Màu nền &amp; hình nền</h3><p>Mình biết cách dùng màu và hình nền để tạo phân cấp thị giác mà vẫn giữ nội dung dễ đọc.</p></article>
+        <article><span>06</span><h3>Typography</h3><p>Mình thực hành chọn cỡ chữ, phông chữ, độ đậm và khoảng cách dòng để nội dung rõ ràng, dễ theo dõi hơn.</p></article>
+      </div>
+    </section>
+
+    <section class="reflection section-wrap section-block" id="tu-danh-gia">
+      <div class="section-heading">
+        <p class="eyebrow">04 / NHÌN LẠI</p>
+        <h2>Tự đánh giá</h2>
+      </div>
+      <div class="reflection-panel">
+        <p>Trong Lab 04, mình tâm đắc nhất phần Box Model vì hiểu content, padding, border và margin giúp tìm nguyên nhân thẻ bị lệch hoặc chiếm nhiều chỗ. Phần khó nhất là cascade và độ đặc hiệu: nhiều quy tắc cùng áp dụng nên cần xem kỹ bộ chọn và thứ tự khai báo. Mình cần luyện cách đặt tên class nhất quán, chia CSS dễ bảo trì và kiểm tra giao diện trên nhiều màn hình. Kiến thức này hữu ích khi thiết kế website thương mại điện tử: thẻ sản phẩm cần ảnh, khoảng cách cân đối; nút mua hàng nổi bật, menu dễ tìm, hiệu ứng hover phản hồi rõ mà không gây rối. Qua bài thực hành, mình thấy CSS tốt vừa tạo thẩm mỹ vừa giúp khách tìm thông tin, so sánh và mua sắm thuận tiện.</p>
+      </div>
+    </section>
   </main>
+
+  <footer class="site-footer section-wrap">
+    <p>CSS Cơ bản · Lab 04</p>
+    <a href="#home">Về đầu trang ↑</a>
+  </footer>
 </body>
 </html>

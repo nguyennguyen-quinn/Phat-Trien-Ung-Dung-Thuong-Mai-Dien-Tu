@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Exercise 4.2 – Embedded Style Sheets</title>
+  <style>
+    body { max-width: 820px; margin: 40px auto; padding: 0 22px; background: #f4f7fb; color: #202b3c; font: 16px/1.65 Arial, sans-serif; }
+    header, main { padding: 22px; border: 1px solid #dce4ef; border-radius: 12px; background: white; }
+    header { margin-bottom: 18px; }
+    .eyebrow { color: #16836d; font-weight: bold; letter-spacing: .08em; }
+    h1 { color: #173a68; }
+    h2 { color: #245c93; }
+    .demo { padding: 14px; border-left: 4px solid #16836d; background: #effaf6; }
+    .demo-list li { margin-bottom: 6px; }
+    nav { display: flex; justify-content: space-between; gap: 12px; margin-top: 24px; }
+    a { color: #175ea8; }
+  </style>
+</head>
+<body>
+  <header>
+    <p class="eyebrow">CSS CƠ BẢN · LAB 04</p>
+    <h1>Exercise 4.2: Embedded Style Sheets</h1>
+    <p>Trang này được tạo từ Exercise 4.1; các quy tắc trình bày đã được chuyển vào thẻ <code>&lt;style&gt;</code> trong phần <code>&lt;head&gt;</code>.</p>
+  </header>
+  <main>
+    <h2>Định dạng bằng CSS nhúng</h2>
+    <p class="demo">Một quy tắc CSS có thể áp dụng cùng kiểu cho mọi phần tử khớp bộ chọn, giúp HTML gọn hơn so với khai báo style trên từng dòng.</p>
+    <ul class="demo-list">
+      <li>CSS nằm trong cùng tệp HTML.</li>
+      <li>Có thể tái sử dụng quy tắc trên nhiều phần tử trong trang.</li>
+      <li>Phù hợp với ví dụ một trang; nhiều trang sẽ khó đồng bộ.</li>
+    </ul>
+    <nav>
+      <a href="lab04-exercise01.html">← Exercise 4.1</a>
+      <a href="lab04-exercise03.html">Exercise 4.3: External →</a>
+    </nav>
+  </main>
+</body>
+</html>
