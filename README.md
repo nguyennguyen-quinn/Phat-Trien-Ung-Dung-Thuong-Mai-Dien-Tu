@@ -1,61 +1,62 @@
-# Phat-Trien-Ung-Dung-Thuong-Mai-Dien-Tu
-Phat Trien Ung Dung Thuong Mai Dien Tu
+# Phát triển ứng dụng thương mại điện tử
 
-# Portfolio cá nhân – Kim Nguyen
+Repository này chứa trang portfolio cá nhân của Kim Nguyen cùng khu vực dành
+cho các bài thực hành HTML/CSS.
 
-Trang portfolio giới thiệu **Nguyen Thi Kim Nguyen**, chuyên gia tư vấn kỹ thuật SAP, tập trung vào ABAP, chuyển đổi S/4HANA và tích hợp hệ thống.
+## Cấu trúc thư mục
 
-## Tệp chính
+```text
+.
+├── Các bài thực hành trước đó/  # Bài tập cũ; hiện chưa có nội dung
+├── CSS-CoBan/
+│   ├── index.html               # Trang khởi đầu cho phần CSS cơ bản
+│   └── css/                     # CSS dùng chung cho phần CSS-CoBan
+├── Lab04/
+│   ├── Exercise01/
+│   ├── Exercise02/
+│   ├── Exercise03/
+│   ├── Exercise04/
+│   ├── Exercise05/
+│   ├── Exercise06/
+│   ├── Exercise07/
+│   ├── Exercise08/
+│   ├── Exercise09/
+│   ├── Exercise10/
+│   ├── Exercise11/
+│   ├── Exercise12/
+│   └── Exercise13/
+├── images/                      # Hình ảnh dùng chung
+├── index.html                   # Portfolio cá nhân (trang chính)
+└── README.md
+```
 
-- `index.htlm` — trang web portfolio, gồm cấu trúc HTML, giao diện CSS và mã JavaScript trong cùng một tệp. Tên tệp hiện tại là `index.htlm` (phần mở rộng bị đảo chữ); nếu muốn máy chủ web tự nhận đây là trang mặc định, nên đổi tên thành `index.html`.
+Các thư mục bài thực hành và `images/` hiện được tạo sẵn để bổ sung nội dung
+sau này; chúng chưa chứa bài tập hay tài nguyên được chuyển từ nơi khác.
 
-## Nội dung trang
+## Trang portfolio
 
-Trang được thiết kế theo dạng một trang cuộn, có thanh điều hướng đến các mục:
+Trang [index.html](./index.html) ở thư mục gốc là portfolio độc lập, gồm HTML,
+CSS và JavaScript trong cùng tệp. Nội dung hiện có được giữ nguyên.
 
-- **Home:** giới thiệu, chuyên môn và một số số liệu nổi bật.
-- **About:** thông tin tổng quan và địa điểm làm việc.
-- **Core Skills:** nhóm kỹ năng SAP, phát triển, tích hợp và phương pháp triển khai.
-- **Experience:** kinh nghiệm làm việc tại Deloitte Consulting SEA và FPT Software.
-- **Featured Projects:** các dự án tiêu biểu về chuyển đổi, tích hợp và triển khai SAP.
-- **Certifications & Education:** chứng chỉ SAP, học vấn và đào tạo.
-- **Contact:** thông tin liên hệ và biểu mẫu chuẩn bị email.
-
-## Chức năng
-
-- Điều hướng đến từng phần bằng liên kết trên thanh menu; trên màn hình nhỏ có nút mở/đóng menu.
-- Lọc dự án theo **All**, **S/4HANA Migration**, **Integration** hoặc **AMS & Rollout** mà không tải lại trang.
-- Hiển thị dần một số nội dung khi cuộn trang; hiệu ứng được giảm hoặc tắt nếu thiết bị bật tùy chọn giảm chuyển động.
-- Nút **Download CV** tạo và tải xuống CV dạng văn bản `.txt` ngay trên trình duyệt, không cần máy chủ.
-- Biểu mẫu liên hệ kiểm tra dữ liệu nhập rồi mở ứng dụng email mặc định với nội dung đã điền sẵn. Biểu mẫu **không gửi dữ liệu đến máy chủ**; người dùng cần tự gửi email.
-- Tự động cập nhật năm hiện tại ở chân trang.
-- Bố cục thích ứng với màn hình điện thoại, máy tính bảng và máy tính.
-
-## Cách sử dụng
-
-### Xem trên máy tính
-
-1. Tải hoặc clone repository về máy.
-2. Mở `index.htlm` bằng trình duyệt hiện đại.
-3. Nếu trình duyệt không mở tệp trực tiếp theo cách mong muốn, đổi tên thành `index.html` rồi mở lại.
-
-### Chạy máy chủ cục bộ (tùy chọn)
-
-Sau khi đổi tên tệp thành `index.html`, có thể chạy máy chủ tĩnh đơn giản trong thư mục dự án:
+Để xem portfolio, mở `index.html` trong trình duyệt hoặc chạy máy chủ tĩnh tại
+thư mục gốc:
 
 ```bash
 python -m http.server 8000
 ```
 
-Sau đó mở `http://localhost:8000` trong trình duyệt.
+Sau đó truy cập <http://localhost:8000>.
 
-## Công nghệ và yêu cầu
+Portfolio tải Tailwind CSS và phông chữ Inter/DM Mono từ CDN, vì vậy cần kết nối
+Internet để hiển thị đầy đủ kiểu chữ và giao diện. Các liên kết nội bộ trong
+portfolio hiện là liên kết đến từng mục trên cùng trang; không có đường dẫn ảnh,
+CSS hoặc JavaScript cục bộ cần cập nhật.
 
-- HTML5, CSS và JavaScript thuần.
-- Tailwind CSS được nạp từ CDN; phông chữ Inter và DM Mono được tải từ Google Fonts.
-- Không cần cài đặt gói hay chạy backend để xem các chức năng phía trình duyệt.
-- Cần kết nối Internet để tải Tailwind CSS và Google Fonts từ các dịch vụ bên ngoài. Nếu không có mạng, trang vẫn có CSS dự phòng nhưng giao diện có thể khác.
+## Bài thực hành
 
-## Tùy chỉnh
-
-Có thể sửa nội dung giới thiệu, kinh nghiệm, dự án và thông tin liên hệ trực tiếp trong `index.htlm`. Nội dung CV tải xuống được khai báo riêng trong mảng `cvText` ở cuối tệp, vì vậy hãy cập nhật phần này nếu muốn CV tải về đồng bộ với nội dung trên trang. Để thay đổi địa chỉ nhận email của biểu mẫu, cập nhật địa chỉ trong xử lý `mailto` ở mã JavaScript.
+- `CSS-CoBan/index.html`: trang khởi đầu cho phần CSS cơ bản. Có thể đặt CSS
+  dùng chung trong `CSS-CoBan/css/`.
+- `Lab04/Exercise01/` đến `Lab04/Exercise13/`: thư mục riêng cho từng bài
+  thực hành Lab04.
+- `Các bài thực hành trước đó/`: nơi lưu các bài thực hành cũ nếu được bổ sung.
+- `images/`: nơi lưu hình ảnh dùng chung cho các bài thực hành.
